@@ -1,0 +1,8 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.safe-zone { position: absolute; left: 30%; right: 30%; top: 0; bottom: 0; background: rgba(34, 197, 94, 0.1); border-radius: 4px; }
+.center-line { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 2px; background: #374151; transform: translateX(-50%); z-index: 10; }
+.stat-bar-track { position: relative; height: 8px; background: #e5e7eb; border-radius: 4px; overflow: visible; }
+.stat-bar-fill { height: 100%; border-radius: 4px; transition: all 0.5s ease; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
